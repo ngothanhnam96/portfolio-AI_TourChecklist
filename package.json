@@ -1,0 +1,15 @@
+{
+  "name": "cam-nang-diem-den",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cẩm Nang Điểm Đến / TourChecklist — a zero-dependency rules engine that turns a destination and a trip profile into a complete, ordered traveller's brief, plus a reference interface.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
