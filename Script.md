@@ -21,7 +21,7 @@ A script for showing the engine to a customer, live or as a screen recording. It
       `?lat=15.88&lon=108.33` for the coordinate hand-off;
       `?dest=rome-it&days=5&who=older&mobility=wheelchair&from=VN` for the mobility note.
 - [ ] Have a phone open on the same link, to show it working at phone width.
-- [ ] Know the two numbers: **27 destinations, 89 rules.**
+- [ ] Know the two numbers: **29 destinations, 89 rules.**
 
 ---
 
@@ -185,7 +185,7 @@ date.
 > "Cẩm Nang Điểm Đến turns a destination and a trip profile into a complete traveller's brief, in the
 > browser, with nothing uploaded. Not a packing list — five phases: what to do ninety days out, what
 > to do in the first twenty-four hours, a dated day plan paced to who is travelling, the local scams
-> and etiquette, and the last day. Twenty-seven destinations, eighty-nine rules, and when two rules
+> and etiquette, and the last day. Twenty-nine destinations, eighty-nine rules, and when two rules
 > contradict each other it shows you which one won and why. Everything that moves is marked 'needs
 > verification'. Zero dependencies, and the engine drops into your product on its own."
 
@@ -195,7 +195,7 @@ date.
 > profile into a whole traveller's brief — and shows which rule wrote every line.
 >
 > Not a packing list. Five phases: **90 days out → first 24 hours → a dated day plan → culture and
-> safety → the last day.** 27 destinations, 89 declarative rules, 58 derived facts per trip.
+> safety → the last day.** 29 destinations, 89 declarative rules, 58 derived facts per trip.
 >
 > 📋 Preparation is a countdown with real calendar dates, not a list
 > ⚖️ When three footwear rules fire at once, it resolves by priority and tells you what it dropped
@@ -213,7 +213,7 @@ date.
 > cẩm nang trọn vòng đời — và chỉ rõ quy tắc nào viết ra từng dòng.
 >
 > Không phải danh sách đồ mang theo. Năm giai đoạn: **90 ngày trước → 24 giờ đầu → lịch từng ngày có
-> ngày thật → văn hoá và an toàn → ngày cuối.** 27 điểm đến, 89 quy tắc khai báo, 58 dữ kiện suy ra
+> ngày thật → văn hoá và an toàn → ngày cuối.** 29 điểm đến, 89 quy tắc khai báo, 58 dữ kiện suy ra
 > cho mỗi chuyến.
 >
 > 📋 Giai đoạn chuẩn bị là lịch đếm ngược có ngày thật, không phải một danh sách

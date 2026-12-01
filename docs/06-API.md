@@ -26,7 +26,7 @@ because the engine is meant to be taken apart.
 {
   slug: "hoi-an-vn",            // <city-or-area>-<iso2>, the handoff contract
   name: "Hội An", country: "Việt Nam", iso2: "VN", region: "Đông Nam Á",
-  lat: 15.88, lon: 108.33, tz: "Asia/Ho_Chi_Minh",
+  lat: 15.88, lon: 108.33, tz: "UTC+7",
   blurb: "…",                   // one line for the chooser card
   languages: ["Tiếng Việt"], english: "limited" | "some" | "widely",
   currency: { code: "VND", name: "đồng" },
@@ -38,16 +38,20 @@ because the engine is meant to be taken apart.
   drive: "left" | "right", driveNote: "…",
   climate: { high: [12 numbers], low: [12 numbers], rain: [12 bands 0–4] },
   seasons: { best: [2,3,4,5,6,7], note: "…" },
-  arrival: "…", taxiScam: "…",
-  pass: { … } | null,           // a transit or sights pass, when one exists
+  arrival: [{ mode, minutes, cost, note }],      // routes in from the airport
+  taxiScam: "…",                // the trick run at this particular airport
+  pass: { name, note } | null,  // a transit or sights pass, when one exists
   transport: [{ name, note }],
   attractions: [Attraction], dishes: [Dish],
   etiquette: ["…"], scams: ["…"], laws: ["…"],
-  dress: "relaxed" | "modest" | "strict", religious: boolean,
-  emergency: { … }, health: { vaccines, malaria, altitude, hospital, note },
+  dress: "casual" | "modest" | "strict", religious: boolean,
+  emergency: { police, fire, ambulance, note },
+  health: { vaccines: ["…"], malaria: boolean, altitude: 1400,   // metres
+            hospital: "…", note: "…" },
   visa: { vn, asean, eu, uk, us, anz, other },   // one note per origin region
   festivals: [{ name, from: [month, day], to: [month, day], lunar, note }],
-  departure: "…",
+  departure: { taxRefund, prohibited: ["…"],
+               souvenirs: [{ name, where }], airportBuffer: 180 },  // minutes
 }
 ```
 
@@ -160,7 +164,7 @@ Returns:
 
 ```js
 {
-  version: 1, asOf: "2026-11-30",
+  version: 1, asOf: "2026-12-01",
   profile, destination,          // destination is a flat summary, not the full record
   match,                         // from resolveDestination — how the destination was found
   summary: { days, start, end, startWeekday, season, inBestSeason, seasonNote,

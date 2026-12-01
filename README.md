@@ -14,7 +14,7 @@ never mix:
 | **Văn hoá và an toàn** — Culture and safety | throughout | dress, etiquette, the local scams, emergency numbers, the laws visitors break by accident |
 | **Trước khi về** — Departure | last day | tax refunds, what may not leave the country, what is worth buying and where, when to leave for the airport |
 
-Behind it: **27 destinations** in 26 countries, **89 declarative rules**, and **58 derived facts**
+Behind it: **29 destinations** in 27 countries, **89 declarative rules**, and **58 derived facts**
 per trip. Rules are plain data, so a new one needs no code.
 
 Zero dependencies, no build step, no network calls at runtime, no image or font files. The world
@@ -58,12 +58,12 @@ This matters more than the feature list, so it comes first.
   nowhere. See [docs/03-TASKS.md](docs/03-TASKS.md).
 - **Know opening hours, prices or festival dates that move.** A lunar-calendar festival is stored as
   an approximate window, not a date.
-- **Cover anywhere outside the 27 destinations.** There is no fallback that invents a brief for a
+- **Cover anywhere outside the 29 destinations.** There is no fallback that invents a brief for a
   city it has never heard of. It offers the nearest destination it does have, with the distance, or
   admits it has nothing.
 - **Replace a guide.** It produces what a good guide would write down. Someone still has to check it.
 
-The dataset is **curated built-in data, not live data**, reviewed `2026-11-30`, and the interface
+The dataset is **curated built-in data, not live data**, reviewed `2026-12-01`, and the interface
 says so in the footer of every brief.
 
 ### The seam for a real data source
@@ -92,7 +92,7 @@ will not work, because the interface is an ES module; use `npm start`.
 
 Two screens.
 
-**The chooser** lists all 27 destinations with a search that ignores diacritics (`hoi an`, `Hội An`
+**The chooser** lists all 29 destinations with a search that ignores diacritics (`hoi an`, `Hội An`
 and `HOIAN` all match), a twelve-month season strip on every card, and a locator map drawn in code
 from a list of coordinate cells. The map says of itself that it is a locator diagram, not an accurate
 geographic map.
@@ -136,8 +136,8 @@ brief how far away it had to go**, rather than failing or pretending.
 
 ```
 src/core/          the engine — no DOM, no globals, deterministic, importable in Node
-  destinations.js  the curated dataset (plain data): 27 destinations, 216 attractions,
-                   135 dishes, 77 festivals, 77 scams, 108 etiquette notes, 80 laws
+  destinations.js  the curated dataset (plain data): 29 destinations, 232 attractions,
+                   145 dishes, 83 festivals, 85 scams, 119 etiquette notes, 90 laws
   profile.js       normalizeProfile and deriveFacts — the 58 flags the rules read
   rules.js         the condition language, the 89 built-in rules, conflict resolution
   itinerary.js     the day plan: pacing, travel time, closures, wet-weather fallback

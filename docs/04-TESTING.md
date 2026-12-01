@@ -48,8 +48,8 @@ test uses a real destination, assert on sets, not on `find()`.**
 
 ## What the brief tests actually assert
 
-- **Every destination produces a usable brief.** 27 slugs × 4 representative party types (`solo`,
-  `family-young`, `older`, `business`) — 108 briefs, each asserted to hold **at least 30 items**, to
+- **Every destination produces a usable brief.** 29 slugs × 4 representative party types (`solo`,
+  `family-young`, `older`, `business`) — 116 briefs, each asserted to hold **at least 30 items**, to
   fill all 5 requested itinerary days, and to carry a visa note longer than ten characters. This is
   the broadest net in the suite and the one that catches a dataset entry missing a block the rules
   read.

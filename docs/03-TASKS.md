@@ -2,9 +2,9 @@
 
 ## Done
 
-- **Dataset.** 27 destinations across 26 countries, carrying 216 attractions, 135 dishes, 77
-  festivals, 77 scams, 108 etiquette notes, 80 laws, and a per-origin-region visa note for all seven
-  regions. Reviewed `2026-11-30`.
+- **Dataset.** 29 destinations across 27 countries, carrying 232 attractions, 145 dishes, 83
+  festivals, 85 scams, 119 etiquette notes, 90 laws, and a per-origin-region visa note for all seven
+  regions. Reviewed `2026-12-01`.
 - **Profile.** `normalizeProfile` fills a complete profile from nothing, clamps the trip length to
   1–30 days, falls back on unknown enum values and reports every field it had to change.
 - **Facts.** `deriveFacts` produces 58 flags plus the `trip`, `climate`, `visa` and `festivals`

@@ -100,8 +100,8 @@ engine reads the clock in exactly one place: filling a start date the caller lef
 
 ## Dataset
 
-Curated, hand-written, built in. **27 destinations across 26 countries**, carrying 216 attractions,
-135 dishes, 77 festivals, 77 scams, 108 etiquette notes and 80 laws.
+Curated, hand-written, built in. **29 destinations across 27 countries**, carrying 232 attractions,
+145 dishes, 83 festivals, 85 scams, 119 etiquette notes and 90 laws.
 
 Facts were chosen to be things that are **stable**: plug type, currency, emergency number, climate
 shape, driving side, which dish a city is known for, the taxi trick run at that particular airport.
